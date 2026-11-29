@@ -8,6 +8,8 @@
 
 B 站上的系列视频教程：[fretDance 教程](https://www.bilibili.com/video/BV1jYp8zQEh2/?spm_id_from=333.1387.0.0)
 
+**MusicDoll** 系列官网（钢琴 / 弦乐 / 鼓 / 古筝 / 竖琴 / 管乐，同一套 midi 到演奏动画的流程）：<https://musicdoll.online>
+
 ### 插件说明
 
 `fret_dance_addon`文件夹下的内容是 blender 插件，使用方法是将整个文件夹压缩成一个 zip 文件，然后在 blender 的 addon 添加界面里找到这个 zip 文件并且添加即可

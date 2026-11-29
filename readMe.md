@@ -10,6 +10,8 @@ Classical Guitar Performance Video: [Jeht - Bird's Poem](https://www.bilibili.co
 
 For detailed tutorials and documentation, please visit my Zhihu Column (知乎专栏): [fretDance Column](https://www.zhihu.com/column/c_1932748054936684153)
 
+Part of the **MusicDoll** family — piano, strings, drums, guzheng, harp and winds, all driven by the same MIDI-to-animation workflow: <https://musicdoll.online>
+
 Tutorial in BiliBili: [FretDance Video Tutorial](https://www.bilibili.com/video/BV1jYp8zQEh2/?spm_id_from=333.1387.0.0)
 
 ### About Addon
